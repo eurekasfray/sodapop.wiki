@@ -1,19 +1,23 @@
 ### LOAD path
+
 Load database from a file.
 
 ---
 
 ### DUMP
+
 Save the database model to the file specified in `load`.
 
 ---
 
 ### SAVE
+
 Alias of the `dump` command.
 
 ---
 
 ### DROP
+
 Delete everything from the database.
 
 ---
@@ -56,9 +60,8 @@ Get all the keys and values in the database.
 ### DEL key
 
 Delete a key. <br/>
-*available since 0.0.1*
 
-> To be implemented.
+> To be implemented. <br/>
 
 ---
 
