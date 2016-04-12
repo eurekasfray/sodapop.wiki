@@ -10,7 +10,7 @@ Save the database model to the file specified in `load`.
 
 ---
 
-### FLUSH
+### DROP
 
 Delete everything from the database.
 
