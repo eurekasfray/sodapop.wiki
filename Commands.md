@@ -1,18 +1,27 @@
-### LOAD path
-
+**LOAD path** <br/>
 Load database from a file.
 
-### DUMP
-
+**DUMP** <br/>
 Save the database model to the file specified in `load`.
 
-### SAVE
-
+**SAVE** <br/>
 Alias of the `dump` command.
 
-### DROP
-
+**DROP** <br/>
 Delete everything from the database.
+
+**INCR key** <br/>
+Increment the integer value of a key by 1.
+
+Return value:
+
+- `true` on success.
+- `false` on failure.
+
+**DBLEN** <br/>
+Get the number of keys in a database.
+
+---
 
 ### SET key value
 
@@ -24,7 +33,7 @@ Get the value of a key.
 
 ### GETALL
 
-Return an array of all keys in the database.
+Get all the keys and values in the database.
 
 ### DEL key
 
@@ -32,11 +41,23 @@ Return an array of all keys in the database.
 
 Delete a key.
 
-### APPEND key
+### APPEND key value
 
 Append a value to a key.
 
-### EXISTS key [key]
+### INCRBY key increment
+
+Increment the integer value of a key by the given amount.
+
+### DECR key
+
+Decrement the integer value of a key by 1.
+
+### DECRBY key increment
+
+Decrement the integer value of a key by the given amount.
+
+### EXISTS key
 
 Determine if key exists.
 
@@ -45,29 +66,19 @@ Return value:
 - `true` if key exists.
 - `false` if key doesn't exist.
 
-### INCR key
-
-Increment the integer value of a key by 1.
-
-Return value:
-
-- `true` on success.
-- `false` on failure.
-
-### INCRBY key increment
-
-Increment the integer value of a key by the given amount.
-
-### DECR key
-
-### DECRBY key increment
-
-### KEYS
+### KEYSMATCH pattern
 
 > To be implemented, <br/>
 > along with name change.
 
 Find all keys matching the given pattern.
+
+### VALSMATCH pattern
+
+> To be implemented, <br/>
+> along with name change.
+
+Find all values matching the given pattern.
 
 ### MOVE key database
 
@@ -81,3 +92,36 @@ Rename a key.
 
 Determine the type stored at a key.
 
+### DSET key pairs[]
+
+Add one or more key-value pairs to a dictionary.
+
+### DGET key field
+
+Return the value for a field in a dictionary.
+
+### DGETALL key
+
+Get all the fields and values in a dictionary.
+
+### DDEL key
+
+Delete a field and value in a dictionary.
+
+### DKEYS key
+
+Get all fields in a dictionary.
+
+### DVALS key
+
+Get all values in a dictionary.
+
+### DEXISTS key field
+
+Determine if field exists in a dictionary.
+
+### DLEN key
+
+> To be implemented.
+
+Get the number of fields in a dictionary.
