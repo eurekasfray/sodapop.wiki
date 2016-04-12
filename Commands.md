@@ -22,17 +22,6 @@ Delete everything from the database.
 
 ---
 
-### INCR key
-
-Increment the integer value of a key by 1.
-
-Return value:
-
-- `true` on success.
-- `false` on failure.
-
----
-
 ### DBLEN
 
 Get the number of keys in a database.
@@ -68,6 +57,17 @@ Delete a key. <br/>
 ### APPEND key value
 
 Append a value to a key.
+
+---
+
+### INCR key
+
+Increment the integer value of a key by 1.
+
+Return value:
+
+- `true` on success.
+- `false` on failure.
 
 ---
 
