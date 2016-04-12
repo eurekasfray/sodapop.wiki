@@ -22,6 +22,12 @@ Set the value of a key.
 
 ---
 
+### APPEND key value
+
+Append a value to a key.
+
+---
+
 ### GET key
 
 Get the value of a key.
@@ -39,12 +45,6 @@ Get all the keys and values in the database.
 Delete a key. <br/>
 
 > To be implemented. <br/>
-
----
-
-### APPEND key value
-
-Append a value to a key.
 
 ---
 
@@ -84,24 +84,6 @@ Return value:
 
 - `true` if key exists.
 - `false` if key doesn't exist.
-
----
-
-### MOVE key database
-
-Move a key to another database.
-
----
-
-### RENAME key newkey
-
-Rename a key.
-
----
-
-### TYPE key
-
-Determine the type stored at a key.
 
 ---
 
