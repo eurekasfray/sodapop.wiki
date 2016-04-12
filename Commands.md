@@ -137,7 +137,7 @@ Determine the type stored at a key.
 
 ### DSET key pairs[]
 
-Add one or more key-value pairs to a dictionary.
+Set multiple fields to multiple values in a dictionary.
 
 ---
 
