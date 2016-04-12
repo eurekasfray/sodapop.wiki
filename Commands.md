@@ -34,17 +34,15 @@ Get the value of a key.
 
 ---
 
-### GETALL
+### KEYS
 
-Get all the keys and values in the database.
+Get all the keys in the database.
 
 ---
 
-### DEL key
+### REM key
 
-Delete a key. <br/>
-
-> To be implemented. <br/>
+Delete a key.
 
 ---
 
@@ -105,7 +103,7 @@ Get all the fields and values in a dictionary.
 
 ---
 
-### DDEL key
+### DREM key
 
 Delete a field and value in a dictionary.
 
