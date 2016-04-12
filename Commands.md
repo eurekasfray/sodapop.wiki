@@ -89,6 +89,7 @@ Decrement the integer value of a key by the given amount.
 ---
 
 ### EXISTS key
+
 Determine if key exists.
 
 Return value:
@@ -99,6 +100,7 @@ Return value:
 ---
 
 ### KEYSMATCH pattern
+
 Find all keys matching the given pattern.
 
 > To be implemented, <br/>
@@ -107,6 +109,7 @@ Find all keys matching the given pattern.
 ---
 
 ### VALSMATCH pattern
+
 Find all values matching the given pattern.
 
 > To be implemented, <br/>
@@ -115,56 +118,67 @@ Find all values matching the given pattern.
 ---
 
 ### MOVE key database
+
 Move a key to another database.
 
 ---
 
 ### RENAME key newkey
+
 Rename a key.
 
 ---
 
 ### TYPE key
+
 Determine the type stored at a key.
 
 ---
 
 ### DSET key pairs[]
+
 Add one or more key-value pairs to a dictionary.
 
 ---
 
 ### DGET key field
+
 Return the value for a field in a dictionary.
 
 ---
 
 ### DGETALL key
+
 Get all the fields and values in a dictionary.
 
 ---
 
 ### DDEL key
+
 Delete a field and value in a dictionary.
 
 ---
 
 ### DKEYS key
+
 Get all fields in a dictionary.
 
 ---
 
 ### DVALS key
+
 Get all values in a dictionary.
 
 ---
 
 ### DEXISTS key field
+
 Determine if field exists in a dictionary.
 
 ---
 
 ### DLEN key
+
 Get the number of fields in a dictionary.
 
 > To be implemented.
