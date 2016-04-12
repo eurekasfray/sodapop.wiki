@@ -16,12 +16,6 @@ Delete everything from the database.
 
 ---
 
-### DBSIZE
-
-Get the number of keys in the database.
-
----
-
 ### SET key value
 
 Set the value of a key.
@@ -90,24 +84,6 @@ Return value:
 
 - `true` if key exists.
 - `false` if key doesn't exist.
-
----
-
-### KEYSMATCH pattern
-
-Find all keys matching the given pattern.
-
-> To be implemented, <br/>
-> along with name change.
-
----
-
-### VALSMATCH pattern
-
-Find all values matching the given pattern.
-
-> To be implemented, <br/>
-> along with name change.
 
 ---
 
