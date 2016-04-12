@@ -10,21 +10,15 @@ Save the database model to the file specified in `load`.
 
 ---
 
-### SAVE
-
-Alias of the `dump` command.
-
----
-
-### DROP
+### FLUSH
 
 Delete everything from the database.
 
 ---
 
-### DBLEN
+### DBSIZE
 
-Get the number of keys in a database.
+Get the number of keys in the database.
 
 ---
 
