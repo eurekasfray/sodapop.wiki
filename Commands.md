@@ -34,9 +34,15 @@ Get the value of a key.
 
 ---
 
+### GETALL
+
+Get all the keys and values in a database.
+
+---
+
 ### KEYS
 
-Get all the keys in the database.
+Get all the keys in a database.
 
 ---
 
